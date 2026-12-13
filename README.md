@@ -16,17 +16,6 @@ FT8-Lite is compatible with all versions of WSJT-X and WS from v3.0.0 onwards. T
   
 -	While FT8-Lite configures the most important settings in WSJT-X/WS, some settings must be configured manually before launching FT8-Lite.
 -	Stations that have been the subject of more than two unsuccessful QSO attempts are blocked for a set period. This prevents stations from repeatedly calling—whether accidentally or intentionally—in an attempt to expose your station as a "robot."
-  
-Further functions are:
--	It is possible to run two instances of WSJT-X/WS and FT8-Lite simultaneously.
--	the software searches and initiates the next QSO with the highest probability of success
--	It accepts incoming calls following a CQ, as well as calls made during an ongoing QSO.
--	Calling sequences are terminated after a user-defined maximum number of attempts.
--	Prioritization is based on DX, new grid squares (QRAs), new DXCC entities, and new CQ or ITU zones.
--	Various options are available to designate call signs as "wanted" or "blocked" (excluded).
--	Although the program was not specifically designed for contests, it supports all common FT8 and FT4 contests. To comply with contest rules, fully automated operation during contests is not supported.
--	It supports "Search & Pounce" (S&P) and "RUN" (calling CQ) modes, as well as a hybrid approach. Two modes are implemented for this: In "MIX" mode, the software searches for other stations calling CQ if no one responds to its own CQ call; after each completed QSO, it issues another CQ call. In "CQ-Idle" mode, by contrast, a CQ call is only issued if no other stations calling CQ are detected.
--	While FT8-Lite automatically configures the most important settings in WSJT-X/WS, some parameters must be set manually before launching FT8-Lite.
--	Stations for which more than two QSO attempts have failed are blocked for a specified period. This prevents repeated calling—whether accidental or intentional—which could otherwise lead to your station being identified as a "robot" (automated operation).
+
 -	Several calling strategies are available: “Best S/N,” “Longest Distance,” “DX Only,” and “Wanted Only.”
 -	In addition to the “Wanted” lists in the configuration menu, you can enter call signs directly in the main window; these will then be selected with the highest priority. This list is temporary—the call signs are deleted once QSOs are logged, or when switching bands or FT modes.
