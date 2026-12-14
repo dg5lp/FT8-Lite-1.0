@@ -1,6 +1,6 @@
 Known issues:
 - PP-Qeueu (postopne) can become too long, in which case the list cannot be deleted. 
-- Does not work with WSJT-X 3.3.0 Beta, at least with the German-language version.
+- Does not work with German-language versions of WSJT-X and WS.
 
 # FT8-Lite-1.0
 FT8-Lite is the evolved version of FT8-Helper. It enables fully automated QSO operation in both S/P (Search and Pounce) and CQ modes. By utilizing a UDP interface combined with the capabilities of Quick-Macros (© Gintaras Didzgalvis), the drawbacks of FT8-Helper have been almost entirely eliminated. It allows for complete, automatic control of WSJT-X and WS (formerly Enhanced WSJT-X) without the limitations previously associated with FT8-Helper.
