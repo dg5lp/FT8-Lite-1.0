@@ -1,3 +1,7 @@
+Issues, solved in v1.0.2
+- It works with WS-3.2.1 using german language selection. Other languages ​​may be supported later
+- A warning is issued when an attempt is made to start "dark mode."
+
 Known issues, solved in v1.0.1:
 - PP-Qeueu (postopne) can become too long, in which case the list cannot be deleted. 
 - Tested with the latest GA versions: WSJT-X v3.0.2 and WS v3.2.1 Standard and AL, with English language setting
