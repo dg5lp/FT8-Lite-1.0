@@ -1,3 +1,8 @@
+New in v1.0.3 - 2026.12.18
+- The WSJT-X/WS versions have been restricted to the GA (General Availability) versions WSJT-X 3.0.x and WS 3.2.x.
+- WS (standard and AL) is supported in the following languages: English, German, Hungarian, and Italian.
+- Some minor errors have been fixed.
+
 Issues, solved in v1.0.2:
 - It works with WS-3.2.1 using german language selection. Other languages ​​may be supported later
 - A warning is issued when an attempt is made to start "dark mode."
