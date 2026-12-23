@@ -29,6 +29,11 @@ FT8-Lite is portable freeware. Download the executable and `UdpRecNeuDll.dll` fr
 
 ## Release history
 
+Known issue in v1.0.3:
+
+Dragging a window or selecting text at the beginning of the 15/7.5-second time window can result in a CQ call—or an unexpected call—going unanswered. A solution is currently being worked on.
+
+
 ### v1.0.3 — 2026-12-18
 - Restricted compatibility to GA releases WSJT-X 3.0.x and WS 3.2.x.
 - Added support for English, German, Hungarian and Italian in WS (Standard and AL).
