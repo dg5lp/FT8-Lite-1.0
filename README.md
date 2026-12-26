@@ -1,7 +1,6 @@
-# FT8-Lite 1.0.3 (Beta)
+# FT8-Lite 1.0.4 (Beta)
 
-[Official website (English / German)](https://dg5lp.darc.de/) · [Downloads on GitHub](https://github.com/dg5lp/Ft8-Lite-1.0)
-
+[Official website (English / German)](https://dg5lp.darc.de/)
 FT8-Lite is the evolved version of FT8-Helper. It enables fully automated QSO operation in both S/P (Search and Pounce) and CQ modes. By utilizing a UDP interface combined with the capabilities of Quick-Macros (© Gintaras Didzgalvis), the drawbacks of FT8-Helper have been almost entirely eliminated. It allows for complete, automatic control of WSJT-X and WS (formerly Enhanced WSJT-X) without the limitations previously associated with FT8-Helper.
 
 Robot-assisted operation strategies help reduce repetitive work and bring structured automation into QSO execution.
@@ -29,12 +28,15 @@ FT8-Lite is portable freeware. Download the executable and `UdpRecNeuDll.dll` fr
 
 ## Release history
 
-Known issue in v1.0.3:
+### v1.0.4 — 2026-12-26
 
+The issue in v1.0.3, with occurred when dragging windows for a long period, could be resolved.
+
+### v1.0.3 — 2026-12-18
+Known issue in v1.0.3:
 Dragging a window or selecting text at the beginning of the 15/7.5-second time window can result in a CQ call—or an unexpected call—going unanswered. A solution is currently being worked on.
 
 
-### v1.0.3 — 2026-12-18
 - Restricted compatibility to GA releases WSJT-X 3.0.x and WS 3.2.x.
 - Added support for English, German, Hungarian and Italian in WS (Standard and AL).
 - Fixed minor errors.
