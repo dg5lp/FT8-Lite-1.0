@@ -1,6 +1,7 @@
 # FT8-Lite 1.0.4 (Beta)
 
 [Official website (English / German)](https://dg5lp.darc.de/)
+
 FT8-Lite is the evolved version of FT8-Helper. It enables fully automated QSO operation in both S/P (Search and Pounce) and CQ modes. By utilizing a UDP interface combined with the capabilities of Quick-Macros (© Gintaras Didzgalvis), the drawbacks of FT8-Helper have been almost entirely eliminated. It allows for complete, automatic control of WSJT-X and WS (formerly Enhanced WSJT-X) without the limitations previously associated with FT8-Helper.
 
 Robot-assisted operation strategies help reduce repetitive work and bring structured automation into QSO execution.
